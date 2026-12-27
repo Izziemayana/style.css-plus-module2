@@ -1,0 +1,31 @@
+/* freshcoop-simple css */
+body { font-family: Arial, Helvetica, sans-serif; background: #e6a743; color: #292015; line-height: 1.6; margin: 0;}
+header {background: #1a3c1a; color: whitesmoke; padding: 20px; text-align: center;}
+header h1 {font: size 2.2rem;}
+nav a, footer a {color: whitesmoke; text-decoration: none; margin:0 10px;}
+nav a:hover {color: #fbbf24; text-decoration:underline;}
+main {max-width: 1000px; margin: auto; padding: 20px;}
+h2 {color: #1a3c1a; margin-bottom: 10px;}
+ul {margin-left: 20px;}
+a {color: #1a7a1a;}
+footer{background: #1a3c1a; color: white; text-align: center; padding: 15px;}
+
+
+/* PRODUCTS */
+.products{display: flex; gap: 15px; flex-wrap: wrap;}
+.product{background: whitesmoke; border: 1px solid#ddd; border-radius: 10px; padding: 15px; width: 300px;}
+.product h3 {margin: 10px 0 5px;}
+.product .price {color: #1a7a1a; font-weight: bold; font-size: 1.2rem;}
+.product .desc {color: #667; font-size: .97 rem;}
+.product > img {width: 100%; height: 170px; object-fit: cover; border-radius: 8px;}
+.product .featured {border: 2px solid #e67e22; background:  #fff7ed;}
+.product .featured button {background: #e67e22;}
+.product button{width: 100%; padding: 10px;border: none; border-radius: 8px; background: #1a3c1a; color: whitesmoke; font-weight: bold;cursor: pointer;}
+.product button:disabled {background: #aaa; cursor: not-allowed;}
+.products .product: first-child { outline: 2px solid #e67e22;}
+.products .product: :last-child { opacity: .96;}
+.product button:hover: not(:disabled) { background:#e67e22: }
+.product h3::first-letter { font-size: 1.5em; color: #e67e22; font-weight: bold;}
+
+
+
