@@ -1,5 +1,5 @@
 
-x post URL https://x.com/israeloluw80043/status/2138894256462827599
+x post URL https://x.com/israeloluw80043/status/21393990039343657414
 live project: https://izziemayana.github.io/style.css-plus-module2/
 # my biggest problem: is how to use selectors properly and i fixed that by working on  the dinner exercise
 # what i learnt: I learnt how to use the class selector which begins with "."
